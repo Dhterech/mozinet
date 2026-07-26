@@ -18,4 +18,5 @@ patch=0,EE,20100564,extended,241e0001
 
 ## Thanks to:
 
+Joo - initiated the project, original github repo
 Zungle - For literally helping on everything lol
